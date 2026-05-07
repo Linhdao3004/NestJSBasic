@@ -1,0 +1,241 @@
+.checkout-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.checkout-container h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #222;
+}
+
+.checkout-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid hsl(210, 80%, 55%);
+}
+
+.checkout-section h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* User Info Section */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.section-header h3 {
+  margin: 0;
+}
+
+.edit-btn {
+  background: hsl(210, 80%, 55%);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.edit-btn:hover {
+  background: hsl(210, 80%, 45%);
+  transform: translateY(-1px);
+}
+
+.save-btn {
+  background: hsl(140, 60%, 50%);
+}
+
+.save-btn:hover {
+  background: hsl(140, 60%, 40%);
+}
+
+.user-info .info-group p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.user-info .info-group strong {
+  color: #222;
+  margin-right: 0.5rem;
+}
+
+.missing-info {
+  color: hsl(0, 70%, 50%);
+  font-weight: 500;
+}
+
+.edit-field {
+  margin: 0.75rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.edit-field label {
+  font-size: 1rem;
+  color: #222;
+}
+
+.edit-input {
+  padding: 0.6rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.edit-input:focus {
+  outline: none;
+  border-color: hsl(210, 80%, 55%);
+}
+
+/* Order Items Section */
+.order-items {
+  background: #fff;
+}
+
+.checkout-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.item-image {
+  flex-shrink: 0;
+}
+
+.item-image img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+}
+
+.item-details {
+  flex: 1;
+}
+
+.item-details h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.item-details p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.item-subtotal {
+  text-align: right;
+  font-size: 1.2rem;
+  color: hsl(210, 80%, 45%);
+  font-weight: 600;
+}
+
+/* Payment Section */
+.payment-section {
+  background: linear-gradient(135deg, rgba(120, 130, 250, 0.1), rgba(180, 100, 250, 0.1));
+  border-left: 4px solid hsl(260, 80%, 55%);
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #ddd;
+}
+
+.total-row h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #222;
+}
+
+.pay-btn {
+  width: 100%;
+  background: linear-gradient(135deg, hsl(210, 80%, 55%), hsl(260, 80%, 55%));
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pay-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.pay-btn:active {
+  transform: translateY(0);
+}
+
+.continue-shopping {
+  display: inline-block;
+  margin-top: 1rem;
+  color: hsl(210, 80%, 45%);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.continue-shopping:hover {
+  text-decoration: underline;
+  color: hsl(210, 80%, 35%);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .checkout-container {
+    padding: 1rem;
+    margin: 1rem;
+  }
+
+  .checkout-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .item-subtotal {
+    align-self: flex-end;
+  }
+
+  .total-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}

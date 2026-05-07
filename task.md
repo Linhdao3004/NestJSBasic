@@ -1,0 +1,6 @@
+- [ ] Update Cart page to navigate to Checkout page
+- [ ] Create Checkout.jsx component with order submission logic
+- [ ] Add Checkout.css styling
+- [ ] Add route for Checkout in App.jsx
+- [ ] Verify navigation to My Orders after payment
+- [ ] Test end-to-end flow

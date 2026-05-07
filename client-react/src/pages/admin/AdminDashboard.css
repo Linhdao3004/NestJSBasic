@@ -1,0 +1,159 @@
+.admin-dashboard {
+    max-width: 1400px;
+}
+
+.admin-dashboard h1 {
+    margin: 0 0 30px 0;
+    color: #2d3748;
+    font-size: 32px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+    transition: all 0.3s ease;
+    border-left: 4px solid;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card.users {
+    border-left-color: #667eea;
+}
+
+.stat-card.products {
+    border-left-color: #f6ad55;
+}
+
+.stat-card.orders {
+    border-left-color: #48bb78;
+}
+
+.stat-card.revenue {
+    border-left-color: #ed64a6;
+}
+
+.stat-icon {
+    font-size: 48px;
+    line-height: 1;
+}
+
+.stat-info h3 {
+    margin: 0 0 8px 0;
+    color: #718096;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-number {
+    margin: 0 0 4px 0;
+    font-size: 32px;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.stat-info small {
+    color: #a0aec0;
+    font-size: 13px;
+}
+
+.recent-section {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.recent-section h2 {
+    margin: 0 0 20px 0;
+    color: #2d3748;
+    font-size: 20px;
+}
+
+.recent-orders {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.recent-order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background: #f7fafc;
+    border-radius: 8px;
+    transition: background 0.2s ease;
+}
+
+.recent-order-item:hover {
+    background: #edf2f7;
+}
+
+.order-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.order-info strong {
+    color: #2d3748;
+}
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-badge.pending {
+    background: #fef5e7;
+    color: #f39c12;
+}
+
+.status-badge.processing {
+    background: #e8f4fd;
+    color: #3498db;
+}
+
+.status-badge.completed {
+    background: #e8f8f5;
+    color: #27ae60;
+}
+
+.status-badge.cancelled {
+    background: #fadbd8;
+    color: #e74c3c;
+}
+
+.order-amount {
+    font-weight: 700;
+    color: #2d3748;
+    font-size: 18px;
+}
+
+.loading {
+    text-align: center;
+    padding: 60px;
+    color: #a0aec0;
+    font-size: 18px;
+}
