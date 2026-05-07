@@ -1,0 +1,23 @@
+# Large executable files
+*.exe
+
+# Dependencies
+node_modules/
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+dist/
+build/
+.next/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
